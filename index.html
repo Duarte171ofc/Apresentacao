@@ -1,0 +1,124 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="theme-color" content="#101d31">
+  <meta name="description" content="Portal educativo sobre artes marciais, cultura, história e academias pelo mundo.">
+  <title>Dojo Mundo | Portal das Artes Marciais</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Barlow+Condensed:wght@500;600;700;800&family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header class="topbar">
+    <a class="brand" href="#inicio"><span class="brand-mark">武</span><span>DOJO<span class="gold">MUNDO</span></span></a>
+    <button class="menu-toggle" id="menuToggle" aria-label="Abrir menu">☰</button>
+    <nav id="mainNav">
+      <a href="#inicio">Início</a><a href="#modalidades">Modalidades</a><a href="#culturas">Culturas</a>
+      <a href="#explorar">Explorar região</a><a href="#sobre">Projeto</a>
+    </nav>
+  </header>
+
+  <main>
+    <section class="hero" id="inicio">
+      <div class="hero-content">
+        <span class="eyebrow">CULTURA • HISTÓRIA • MOVIMENTO</span>
+        <h1>MAIS DO QUE<br><span class="gold">LUTAR.</span><br>É CONHECER.</h1>
+        <p>Explore as artes marciais do mundo, descubra suas origens, tradições e encontre lugares para treinar.</p>
+        <div class="hero-actions">
+          <a class="btn primary" href="#modalidades">Explorar modalidades <span>↗</span></a>
+          <a class="btn outline" href="#explorar">Encontrar academias</a>
+        </div>
+        <div class="hero-stats"><div><strong>09</strong><span>modalidades</span></div><div><strong>08+</strong><span>culturas e origens</span></div><div><strong>∞</strong><span>histórias para descobrir</span></div></div>
+      </div>
+      <div class="hero-art" aria-hidden="true">
+        <div class="orbit orbit-one"></div><div class="orbit orbit-two"></div><div class="orbit orbit-three"></div>
+        <div class="kanji">道</div><div class="hero-caption">RESPEITO · DISCIPLINA · TRADIÇÃO</div>
+      </div>
+    </section>
+
+    <section class="intro section-wrap">
+      <div><span class="eyebrow">01 / CONCEITO</span><h2>O que são artes marciais?</h2></div>
+      <p>São práticas corporais organizadas que reúnem técnicas de combate, defesa, treinamento e valores culturais. Cada modalidade carrega costumes, histórias e tradições do lugar onde surgiu.</p>
+      <div class="three-cards">
+        <article class="info-card red-line"><span class="card-icon">◈</span><h3>Defesa e combate</h3><p>Técnicas para atacar, defender, controlar a distância e evitar golpes.</p></article>
+        <article class="info-card gold-line"><span class="card-icon">◎</span><h3>Disciplina</h3><p>Treino contínuo, autocontrole, concentração e respeito às regras.</p></article>
+        <article class="info-card teal-line"><span class="card-icon">✧</span><h3>Cultura</h3><p>Histórias, símbolos, uniformes, música e tradições de diferentes povos.</p></article>
+      </div>
+    </section>
+
+    <section class="section-wrap" id="modalidades">
+      <div class="section-heading"><div><span class="eyebrow">02 / CATÁLOGO</span><h2>Conheça as modalidades</h2><p>Escolha uma luta para conhecer sua história e seus costumes.</p></div><div class="search-mini"><input id="martialSearch" type="search" placeholder="Pesquisar modalidade..."><span>⌕</span></div></div>
+      <div class="martial-grid" id="martialGrid"></div>
+      <p class="empty-state" id="noMartial" hidden>Nenhuma modalidade encontrada. Tente outro nome.</p>
+    </section>
+
+    <section class="culture-section" id="culturas">
+      <div class="section-wrap">
+        <div class="section-heading"><div><span class="eyebrow">03 / CULTURAS DO MUNDO</span><h2>Uma luta, muitas histórias</h2><p>As artes marciais também são uma forma de conhecer a identidade de cada povo.</p></div></div>
+        <div class="culture-grid">
+          <article class="culture-card china"><div class="culture-symbol">中</div><div><span>ÁSIA</span><h3>China</h3><p>Tradições milenares, estilos variados de kung fu, filosofia, equilíbrio e disciplina.</p><a href="#modalidades" data-filter="Kung Fu">Ver Kung Fu ↗</a></div></article>
+          <article class="culture-card japan"><div class="culture-symbol">日</div><div><span>ÁSIA</span><h3>Japão</h3><p>Judô e karatê valorizam respeito, aperfeiçoamento pessoal, etiqueta e autocontrole.</p><a href="#modalidades" data-filter="Judô">Ver modalidades ↗</a></div></article>
+          <article class="culture-card korea"><div class="culture-symbol">태</div><div><span>ÁSIA</span><h3>Coreia</h3><p>O taekwondo destaca chutes rápidos, disciplina, saudação e respeito ao mestre.</p><a href="#modalidades" data-filter="Taekwondo">Ver Taekwondo ↗</a></div></article>
+          <article class="culture-card thailand"><div class="culture-symbol">ม</div><div><span>ÁSIA</span><h3>Tailândia</h3><p>O Muay Thai reúne técnicas de combate e cerimônias tradicionais como Wai Kru e Ram Muay.</p><a href="#modalidades" data-filter="Muay Thai">Ver Muay Thai ↗</a></div></article>
+          <article class="culture-card brazil"><div class="culture-symbol">BR</div><div><span>AMÉRICA DO SUL</span><h3>Brasil</h3><p>Capoeira e jiu-jitsu brasileiro expressam histórias de resistência, transformação e identidade.</p><a href="#modalidades" data-filter="Capoeira">Ver modalidades ↗</a></div></article>
+          <article class="culture-card england"><div class="culture-symbol">UK</div><div><span>EUROPA</span><h3>Inglaterra</h3><p>O boxe moderno foi organizado entre os séculos XVIII e XIX e ganhou tradição esportiva internacional.</p><a href="#modalidades" data-filter="Boxe">Ver Boxe ↗</a></div></article>
+        </div>
+      </div>
+    </section>
+
+    <section class="section-wrap timeline-section">
+      <div class="section-heading"><div><span class="eyebrow">04 / NO BRASIL</span><h2>Como chegaram ao Brasil?</h2><p>A presença cresceu por imigração, mestres visitantes, academias, associações e intercâmbios culturais.</p></div></div>
+      <div class="timeline">
+        <div class="timeline-item"><span>SÉC. XIX</span><p>A capoeira já se desenvolvia no Brasil, ligada à experiência e resistência de africanos escravizados e seus descendentes.</p></div>
+        <div class="timeline-item"><span>1908–1910s</span><p>A imigração japonesa e a chegada de professores ajudaram a divulgar práticas como judô e jiu-jitsu.</p></div>
+        <div class="timeline-item"><span>1950–1970s</span><p>Novas academias e mestres difundiram karatê, kung fu e taekwondo em diferentes regiões.</p></div>
+        <div class="timeline-item"><span>ATUALIDADE</span><p>As modalidades são praticadas em academias, escolas, projetos sociais e competições.</p></div>
+      </div>
+    </section>
+
+    <section class="finder-section" id="explorar">
+      <div class="section-wrap finder-layout">
+        <div class="finder-copy"><span class="eyebrow">05 / BUSCA PELO MUNDO</span><h2>Encontre onde treinar.</h2><p>Pesquise um país, estado ou cidade e descubra academias e espaços de artes marciais próximos da região escolhida.</p>
+          <div class="finder-note"><span>⌖</span><div><strong>Busca por localização</strong><small>Os resultados dependem dos dados públicos disponíveis no mapa.</small></div></div>
+          <div class="finder-note"><span>↗</span><div><strong>Veja no mapa</strong><small>Abra o endereço e confira rotas, avaliações e informações atualizadas.</small></div></div>
+        </div>
+        <div class="finder-panel">
+          <h3>Pesquisar uma região</h3><p class="panel-sub">Informe a localização que deseja explorar.</p>
+          <form id="locationForm">
+            <label for="country">País</label><input id="country" name="country" placeholder="Ex.: Brasil, Japão, Tailândia" value="Brasil" required>
+            <label for="region">Estado / Província <span>(opcional)</span></label><input id="region" name="region" placeholder="Ex.: Paraná, São Paulo">
+            <label for="city">Cidade <span>(opcional)</span></label><input id="city" name="city" placeholder="Ex.: Curitiba">
+            <label for="style">Modalidade <span>(opcional)</span></label>
+            <select id="style" name="style"><option value="">Todas as modalidades</option><option>Kung Fu</option><option>Judô</option><option>Karatê</option><option>Taekwondo</option><option>Muay Thai</option><option>Capoeira</option><option>Jiu-Jitsu</option><option>Kickboxing</option><option>Boxe</option></select>
+            <button class="btn primary full" type="submit" id="searchPlaces">Buscar academias <span>⌕</span></button>
+          </form>
+          <div id="searchStatus" class="search-status" aria-live="polite">Digite uma região para começar a pesquisa.</div>
+          <div id="academyResults" class="academy-results"></div>
+          <div id="mapLinks" class="map-links"></div>
+          <small class="data-disclaimer">A busca utiliza dados abertos do OpenStreetMap. Nem todas as academias estão cadastradas ou possuem modalidade identificada. Use os links do mapa para conferir informações recentes.</small>
+        </div>
+      </div>
+    </section>
+
+    <section class="section-wrap training-section">
+      <div class="section-heading"><div><span class="eyebrow">06 / NA PRÁTICA</span><h2>Como funciona um treino?</h2><p>Os métodos variam, mas muitas modalidades combinam preparação física, técnica e aprendizagem de valores.</p></div></div>
+      <div class="steps">
+        <article><b>01</b><h3>Aquecimento</h3><p>Preparar o corpo e reduzir o risco de lesões.</p></article>
+        <article><b>02</b><h3>Técnica</h3><p>Aprender movimentos, posições, golpes, defesas e quedas.</p></article>
+        <article><b>03</b><h3>Prática</h3><p>Treinar em duplas, sequências ou exercícios controlados.</p></article>
+        <article><b>04</b><h3>Respeito</h3><p>Seguir regras, ouvir o professor e cuidar dos colegas.</p></article>
+      </div>
+      <p class="training-foot">Faixas, uniformes, saudações, música e cerimônias mudam de acordo com a tradição de cada arte.</p>
+    </section>
+
+    <section class="closing" id="sobre"><div class="section-wrap closing-inner"><span class="eyebrow">07 / NOSSO PROJETO</span><h2>Mais do que lutar,<br><span class="gold">é conhecer culturas.</span></h2><p>As artes marciais conectam corpo, mente e cultura. Ao conhecer suas origens, entendemos que cada movimento carrega uma parte da história de uma comunidade.</p><div class="closing-tags">RESPEITO <i>•</i> DISCIPLINA <i>•</i> TRADIÇÃO <i>•</i> SUPERAÇÃO</div><a class="btn outline" href="#inicio">Voltar ao início ↑</a></div></section>
+  </main>
+  <footer><a class="brand" href="#inicio"><span class="brand-mark">武</span><span>DOJO<span class="gold">MUNDO</span></span></a><p>Portal educativo • Cultura, história e movimento</p><small>Conteúdo histórico baseado nos slides do projeto escolar. Informações de academias dependem de fontes públicas e podem mudar.</small></footer>
+
+  <div class="modal" id="martialModal" aria-hidden="true"><div class="modal-backdrop" data-close></div><article class="modal-box"><button class="modal-close" data-close aria-label="Fechar">×</button><div id="modalContent"></div></article></div>
+  <script src="script.js"></script>
+</body>
+</html>

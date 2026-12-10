@@ -1,0 +1,76 @@
+const martialArts = [
+ {name:"Kung Fu (Wushu)",country:"China",origin:"Surgiu na China e reúne muitos estilos desenvolvidos em diferentes regiões e épocas. Não possui um único inventor.",creator:"Não existe um criador individual. O wushu foi formado por práticas populares, militares e tradições de diferentes mestres; o Templo Shaolin tornou-se referência de alguns estilos.",arrival:"A divulgação no Brasil ocorreu principalmente por mestres e imigrantes chineses, com expansão de academias a partir da segunda metade do século XX.",how:"Os treinos combinam preparação física, sequências tradicionais (taolu) e, em algumas escolas, combate e armas.",culture:"Pode envolver filosofia chinesa, disciplina, respiração, equilíbrio e práticas ligadas à saúde.",tech:"Movimentos de mãos e pernas, chutes, socos, esquivas e, em alguns estilos, bastões e outras armas tradicionais.",symbol:"武",tag:"CHINA"},
+ {name:"Judô",country:"Japão • 1882",origin:"Foi desenvolvido em Tóquio, Japão, no século XIX, como método de educação física e formação pessoal.",creator:"Jigoro Kano organizou técnicas de escolas tradicionais de jujutsu e fundou o Kodokan em 1882.",arrival:"Chegou por meio da imigração japonesa e de professores como Mitsuyo Maeda, que veio ao Brasil em 1914 e realizou demonstrações.",how:"Os praticantes treinam quedas, projeções e técnicas de controle, em pé e no solo, seguindo regras.",culture:"A saudação, o judogi (uniforme), o respeito ao parceiro e os valores de disciplina e benefício mútuo fazem parte da prática.",tech:"Projeções, imobilizações, estrangulamentos e chaves de braço. No esporte, vence-se por pontuação ou finalização conforme as regras.",symbol:"柔",tag:"JAPÃO"},
+ {name:"Karatê",country:"Okinawa • Japão",origin:"Nasceu em Okinawa, no antigo Reino de Ryukyu, a partir de técnicas locais de defesa pessoal e influências de práticas chinesas.",creator:"Não há um único inventor. Gichin Funakoshi é reconhecido por divulgar o karatê em outras regiões do Japão a partir de 1922.",arrival:"Foi difundido no Brasil por mestres e imigrantes japoneses. Academias começaram a se estabelecer no país em meados do século XX.",how:"O treino costuma incluir kihon (fundamentos), kata (sequências) e kumite (combate).",culture:"A saudação, o dojo, o karatê-gi e os kata reforçam respeito, autocontrole e aperfeiçoamento pessoal.",tech:"Socos, chutes, bloqueios, deslocamentos e combinações de ataque e defesa.",symbol:"空",tag:"JAPÃO"},
+ {name:"Taekwondo",country:"Coreia",origin:"Desenvolvido na Coreia, reunindo influências de práticas coreanas anteriores e de artes de combate modernas.",creator:"Choi Hong Hi é amplamente reconhecido por propor o nome Taekwon-Do em 1955 e ajudar a organizar sua difusão; outros mestres também participaram.",arrival:"Chegou ao Brasil por mestres coreanos e imigrantes, com expansão de academias especialmente a partir das décadas de 1960 e 1970.",how:"Os treinos trabalham fundamentos, sequências (poomsae), combate esportivo e técnicas de defesa.",culture:"A etiqueta, a saudação, o dobok e o respeito ao mestre e aos colegas são elementos importantes da tradição.",tech:"É conhecido pelos chutes rápidos e variados, além de socos, bloqueios e esquivas.",symbol:"태",tag:"COREIA"},
+ {name:"Muay Thai",country:"Tailândia",origin:"Tem raízes em antigas práticas de combate da Tailândia, ligadas à defesa e à história militar do país. Evoluiu ao longo de muitos séculos.",creator:"Não há um inventor único. A modalidade foi transmitida e transformada por gerações de guerreiros, professores e praticantes.",arrival:"Chegou ao Brasil por intercâmbios, professores e academias; ganhou visibilidade com a expansão dos esportes de combate.",how:"Em academias, os treinos combinam condicionamento, técnicas em aparadores, exercícios em dupla e sparring controlado.",culture:"O respeito aos mestres, o Wai Kru, o Ram Muay e a música tradicional em cerimônias fazem parte da identidade cultural tailandesa.",tech:"Conhecida como a luta das oito armas: punhos, cotovelos, joelhos e canelas/pés. Também utiliza clinch.",symbol:"ม",tag:"TAILÂNDIA"},
+ {name:"Capoeira",country:"Brasil",origin:"Desenvolveu-se no Brasil a partir de práticas de combate trazidas por africanos escravizados e recriadas por seus descendentes.",creator:"Não tem um criador individual. É uma criação coletiva afro-brasileira, ligada à resistência, à sociabilidade e à preservação cultural.",arrival:"É originária do próprio Brasil. Foi perseguida e criminalizada em parte de sua história, mas continuou viva e se espalhou pelo país e pelo mundo.",how:"A prática acontece em rodas, com jogo entre duas pessoas, acompanhamento musical, canto e palmas.",culture:"A roda, o berimbau, o pandeiro, o canto e a ginga unem luta, música, dança, jogo e memória cultural.",tech:"Esquivas, chutes, rasteiras, acrobacias e jogo estratégico em dupla, acompanhados pelo ritmo da roda.",symbol:"◉",tag:"BRASIL"},
+ {name:"Jiu-Jitsu Brasileiro (BJJ)",country:"Brasil • raízes no Japão",origin:"Tem raízes no jujutsu japonês e no judô Kodokan. O estilo brasileiro se desenvolveu no Brasil, especialmente a partir do início do século XX.",creator:"Mitsuyo Maeda, conhecido como Conde Koma, ensinou técnicas a Carlos Gracie. A família Gracie e outros praticantes ajudaram a desenvolver diferentes métodos brasileiros; não foi obra de uma só pessoa.",arrival:"Maeda chegou ao Pará em 1914. A partir dos ensinamentos transmitidos no Brasil, Carlos Gracie e outros praticantes desenvolveram e difundiram o jiu-jitsu brasileiro.",how:"A luta busca controlar o adversário, avançar posições e finalizar com estrangulamentos ou chaves, principalmente no solo.",culture:"O kimono, as faixas, a saudação e o respeito ao parceiro fazem parte da prática. A modalidade valoriza técnica, estratégia e perseverança.",tech:"Quedas, raspagens, passagens de guarda, montadas, estrangulamentos e chaves articulares.",symbol:"柔",tag:"BRASIL"},
+ {name:"Kickboxing",country:"Japão • década de 1960",origin:"Foi organizado no Japão na década de 1960, combinando elementos do karatê, do boxe e de outras modalidades de combate.",creator:"O promotor japonês Osamu Noguchi é apontado como responsável por criar o nome e organizar o kickboxing em 1964. A modalidade foi construída com participação de vários lutadores e mestres.",arrival:"Chegou ao Brasil por meio de professores, academias e intercâmbios internacionais, crescendo junto aos esportes de contato.",how:"Os atletas treinam golpes de punho e perna, movimentação, defesa, condicionamento e combate sob regras específicas.",culture:"É uma modalidade esportiva moderna e internacional. As regras variam entre organizações e estilos, por isso nem todas permitem os mesmos golpes.",tech:"Combina socos do boxe com chutes; conforme a regra, pode incluir joelhadas e outras técnicas.",symbol:"蹴",tag:"JAPÃO"},
+ {name:"Boxe",country:"Raízes antigas • Inglaterra",origin:"Há registros de lutas com os punhos em civilizações antigas. O boxe moderno foi organizado na Inglaterra, especialmente entre os séculos XVIII e XIX.",creator:"Não tem um inventor único. As regras de Queensberry, redigidas por John Graham Chambers em 1867, foram fundamentais para o boxe moderno.",arrival:"Foi introduzido no Brasil no início do século XX, com a chegada de marinheiros e a organização de lutas e clubes; depois se espalhou por academias e competições.",how:"Dois atletas lutam em um ringue, usando luvas e seguindo categorias de peso, rounds e regras de pontuação.",culture:"Possui tradição esportiva internacional, com treinamentos, academias, árbitros e competições amadoras e profissionais.",tech:"Jabs, diretos, cruzados, ganchos, esquivas, bloqueios e movimentação de pernas.",symbol:"拳",tag:"INGLATERRA"}
+];
+
+const grid=document.getElementById('martialGrid');
+const modal=document.getElementById('martialModal');
+const modalContent=document.getElementById('modalContent');
+function renderArts(filter=""){
+ const list=martialArts.filter(a=>(a.name+" "+a.country).toLowerCase().includes(filter.toLowerCase()));
+ grid.innerHTML=list.map(a=>`<article class="martial-card" tabindex="0" role="button" data-name="${a.name}"><div class="martial-art"><span>${a.symbol}</span></div><div class="martial-card-body"><small>${a.tag} • ORIGEM</small><h3>${a.name}</h3><p>${a.origin}</p><span class="card-link">CONHECER HISTÓRIA ↗</span></div></article>`).join('');
+ document.getElementById('noMartial').hidden=list.length>0;
+ grid.querySelectorAll('.martial-card').forEach(card=>{const open=()=>showArt(card.dataset.name);card.addEventListener('click',open);card.addEventListener('keydown',e=>{if(e.key==='Enter'||e.key===' '){e.preventDefault();open()}})});
+}
+function showArt(name){
+ const a=martialArts.find(x=>x.name===name); if(!a)return;
+ modalContent.innerHTML=`<span class="modal-origin">${a.tag} • ${a.country.toUpperCase()}</span><h2>${a.name}</h2><div class="modal-grid"><div class="modal-fact"><h3>Origem e desenvolvimento</h3><p>${a.origin}</p></div><div class="modal-fact"><h3>Quem criou / desenvolveu?</h3><p>${a.creator}</p></div><div class="modal-fact"><h3>Como chegou ao Brasil?</h3><p>${a.arrival}</p></div><div class="modal-fact"><h3>Como funciona?</h3><p>${a.how}</p></div><div class="modal-fact"><h3>Cultura e tradições</h3><p>${a.culture}</p></div><div class="modal-fact"><h3>Técnicas / características</h3><p>${a.tech}</p></div></div><div class="modal-footer">Conteúdo baseado nas informações dos slides do projeto. Consulte fontes especializadas para aprofundar a pesquisa.</div>`;
+ modal.classList.add('open');modal.setAttribute('aria-hidden','false');document.body.style.overflow='hidden';
+}
+function closeModal(){modal.classList.remove('open');modal.setAttribute('aria-hidden','true');document.body.style.overflow=''}
+document.querySelectorAll('[data-close]').forEach(x=>x.addEventListener('click',closeModal));
+document.addEventListener('keydown',e=>{if(e.key==='Escape')closeModal()});
+document.getElementById('martialSearch').addEventListener('input',e=>renderArts(e.target.value));
+document.querySelectorAll('[data-filter]').forEach(link=>link.addEventListener('click',()=>{document.getElementById('martialSearch').value=link.dataset.filter;renderArts(link.dataset.filter)}));
+renderArts();
+
+document.getElementById('menuToggle').addEventListener('click',()=>document.getElementById('mainNav').classList.toggle('show'));
+document.querySelectorAll('#mainNav a').forEach(a=>a.addEventListener('click',()=>document.getElementById('mainNav').classList.remove('show')));
+
+// Pesquisa geográfica com Nominatim + Overpass (OpenStreetMap).
+const form=document.getElementById('locationForm');
+const statusBox=document.getElementById('searchStatus');
+const resultsBox=document.getElementById('academyResults');
+const mapLinks=document.getElementById('mapLinks');
+const escapeHTML=s=>String(s).replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
+form.addEventListener('submit',async e=>{
+ e.preventDefault();
+ const country=document.getElementById('country').value.trim();
+ const region=document.getElementById('region').value.trim();
+ const city=document.getElementById('city').value.trim();
+ const style=document.getElementById('style').value;
+ const query=[city,region,country].filter(Boolean).join(', ');
+ if(!country){statusBox.textContent='Informe pelo menos um país.';return}
+ const button=document.getElementById('searchPlaces');button.disabled=true;button.textContent='Pesquisando...';
+ resultsBox.innerHTML='';mapLinks.innerHTML='';statusBox.textContent='Localizando a região...';
+ const googleQuery=encodeURIComponent([style||'academias de artes marciais',query].join(' '));
+ mapLinks.innerHTML=`<a target="_blank" rel="noopener" href="https://www.google.com/maps/search/${googleQuery}">Abrir busca no Google Maps ↗</a><a target="_blank" rel="noopener" href="https://www.openstreetmap.org/search?query=${encodeURIComponent(query)}">Ver região no OpenStreetMap ↗</a>`;
+ try{
+  const geoUrl='https://nominatim.openstreetmap.org/search?format=jsonv2&limit=1&q='+encodeURIComponent(query);
+  const geoResponse=await fetch(geoUrl,{headers:{'Accept-Language':'pt-BR'}});
+  if(!geoResponse.ok)throw new Error('Serviço de localização indisponível.');
+  const places=await geoResponse.json();
+  if(!places.length){statusBox.textContent='Não encontramos essa região. Confira a escrita ou tente incluir estado e país.';return}
+  const place=places[0];const lat=Number(place.lat),lon=Number(place.lon);
+  statusBox.textContent=`Região encontrada: ${place.display_name}. Procurando locais de treinamento...`;
+  const radius=city?12000:35000;
+  const around=`(around:${radius},${lat},${lon})`;
+  const terms=['martial_arts','sports_centre','fitness_centre','dojo'];
+  const queryOverpass=`[out:json][timeout:25];(node${around}[leisure~"sports_centre|fitness_centre"][sport];way${around}[leisure~"sports_centre|fitness_centre"][sport];relation${around}[leisure~"sports_centre|fitness_centre"][sport];node${around}[sport~"martial_arts|karate|judo|taekwondo|boxing|kickboxing|wrestling|jiu-jitsu|muay_thai|kung_fu|capoeira"];way${around}[sport~"martial_arts|karate|judo|taekwondo|boxing|kickboxing|wrestling|jiu-jitsu|muay_thai|kung_fu|capoeira"];node${around}[name~"academia|dojo|karate|judô|judo|muay|jiu|boxe|taekwondo|kung fu",i];);out center tags 40;`;
+  const overpass=await fetch('https://overpass-api.de/api/interpreter',{method:'POST',headers:{'Content-Type':'application/x-www-form-urlencoded;charset=UTF-8'},body:'data='+encodeURIComponent(queryOverpass)});
+  if(!overpass.ok)throw new Error('A base de academias está temporariamente indisponível.');
+  const data=await overpass.json();
+  let items=(data.elements||[]).map(el=>{const t=el.tags||{};return {name:t.name||t['name:pt']||t.operator||'Local de treinamento',sport:t.sport||t.leisure||t.amenity||'Esporte',address:[t['addr:street'],t['addr:housenumber'],t['addr:city']].filter(Boolean).join(', '),lat:el.lat??el.center?.lat,lon:el.lon??el.center?.lon,id:el.id}}).filter((x,i,arr)=>arr.findIndex(y=>y.id===x.id)===i);
+  if(style){const key=style.toLowerCase().replace('jiu-jitsu','jiu');const filtered=items.filter(x=>(x.name+' '+x.sport).toLowerCase().includes(key.split(' ')[0])||(key==='jiu-jitsu'&&(x.name+' '+x.sport).toLowerCase().includes('jiu')));if(filtered.length)items=filtered;}
+  if(!items.length){statusBox.textContent='Região localizada, mas não encontramos academias cadastradas na base aberta para essa área. Use a busca no Google Maps acima para ver mais opções.';}
+  else{statusBox.textContent=`Encontramos ${items.length} local(is) cadastrado(s) em um raio aproximado de ${city?'12':'35'} km. Confira os detalhes antes de visitar.`;resultsBox.innerHTML=items.slice(0,18).map(x=>`<div class="academy-item"><strong>${escapeHTML(x.name)}</strong><span>${escapeHTML(x.sport)}${x.address?' • '+escapeHTML(x.address):''}</span>${x.lat&&x.lon?`<a target="_blank" rel="noopener" href="https://www.openstreetmap.org/?mlat=${x.lat}&mlon=${x.lon}#map=18/${x.lat}/${x.lon}">Ver localização ↗</a>`:''}</div>`).join('');}
+ }catch(err){statusBox.textContent=(err.message||'Não foi possível concluir a busca.')+' Você ainda pode usar a busca no Google Maps acima.';}
+ finally{button.disabled=false;button.innerHTML='Buscar academias <span>⌕</span>';}
+});

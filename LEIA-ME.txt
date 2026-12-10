@@ -1,0 +1,26 @@
+DOJO MUNDO — Portal das Artes Marciais
+
+COMO ABRIR
+1. Extraia o arquivo ZIP.
+2. Abra a pasta portal_artes_marciais.
+3. Dê dois cliques em index.html (recomendado usar Chrome, Edge ou Firefox).
+
+ARQUIVOS
+- index.html: estrutura do site.
+- style.css: visual e responsividade.
+- script.js: modalidades, janelas de detalhes e busca por academias.
+
+PESQUISA DE ACADEMIAS
+A busca utiliza serviços públicos do OpenStreetMap (Nominatim e Overpass).
+É necessário estar conectado à internet. A cobertura depende dos dados cadastrados
+por colaboradores; por isso, nem todas as academias aparecem. O botão Google Maps
+abre uma busca complementar para a região informada.
+
+CONTEÚDO
+As informações históricas das nove modalidades foram organizadas a partir dos
+slides enviados. O site mantém os pontos apresentados no material e não pretende
+substituir a confirmação em fontes especializadas.
+
+PERSONALIZAÇÃO
+Você pode editar os textos das modalidades no começo de script.js e as cores em
+style.css. O site não precisa de instalação ou servidor para abrir como página local.
